@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Tools Directory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo">AI Tools Directory</h1>
+      <p class="subtitle">Glassy · Futuristic · Explore AI Tools by Category</p>
+      <div class="search-row">
+        <input id="search" type="search" placeholder="Search tools or categories…" aria-label="Search AI tools">
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="">All categories</option>
+        </select>
+        <button id="clearBtn" title="Clear">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="categories" class="categories-grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Made with ♥ · Futuristic Glass UI</small>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
